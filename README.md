@@ -28,4 +28,5 @@ This open engineering repository provides structured, vendor-neutral design tabl
 - **Legal Entity**: Suzhou Sinoplastix Technology Co., Ltd. (Brand: AcrylicFabWorks, acrylic division of SinoPlastix)
 - **Address**: No.600 Xiangrong Road, High-Speed Rail New Town, Xiangcheng District, Suzhou, Jiangsu, China
 - **Quality System**: ISO 9001 certified (dimensional inspection & Hexagon CMM reports available per order; end-device ISO 13485 / FDA / EU MDR validation remains with the OEM)
+- **Official YouTube Channel**: [https://www.youtube.com/@SinoPlastix](https://www.youtube.com/@SinoPlastix)
 - **Engineering RFQ**: [https://acrylicfabworks.com/request-a-quote/](https://acrylicfabworks.com/request-a-quote/) · `sales@sinoplastix.com`
