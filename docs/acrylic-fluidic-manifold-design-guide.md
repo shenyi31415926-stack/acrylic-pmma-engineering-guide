@@ -27,3 +27,9 @@ Never specify extruded acrylic for CNC-machined or bonded fluidic manifolds. Ext
 - **Pilot / OEM Batch Runs (50–500 pcs)**: Locked 5-axis fixtures, ISO 9001 batch traceability, Hexagon CMM dimensional reports (typical range `$35–$110/manifold`).
 
 Full capability overview & STEP upload: [https://acrylicfabworks.com/applications/acrylic-fluidic-manifolds-syringe-pump-blocks/](https://acrylicfabworks.com/applications/acrylic-fluidic-manifolds-syringe-pump-blocks/)
+
+## Official 5-Axis CNC Machining Showcase Videos (YouTube — @SinoPlastix)
+
+- **Custom CNC Acrylic Fluidic Manifolds & Deep Micro-Bores (±0.01 mm, Cast PMMA)**: https://www.youtube.com/shorts/Jnqe4HI0F4k → [Engineering Specs & Quote](https://acrylicfabworks.com/applications/acrylic-fluidic-manifolds-syringe-pump-blocks/)
+- **Deep Micro-Bores & Chip-Free Fine Threads in Cast PMMA (±0.01 mm CNC Acrylic)**: https://www.youtube.com/shorts/VfYZuuTjInM → [PMMA Microfluidic CNC](https://acrylicfabworks.com/applications/pmma-microfluidic-chips-cnc-machining/)
+- **5-Axis Optical CNC Acrylic Flow Cells & PMMA Housings (92% Clarity, Ra 0.1)**: https://www.youtube.com/shorts/xkdZ1aELh_o → [Optical Flow Cells](https://acrylicfabworks.com/applications/acrylic-optical-flow-cells-rotameter-blocks/)
