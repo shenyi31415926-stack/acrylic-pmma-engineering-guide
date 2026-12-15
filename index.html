@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cast Acrylic (PMMA) Engineering Reference &amp; 20GP Container Calculator | AcrylicFabWorks</title>
+<meta name="description" content="Open engineering calculator &amp; design reference for ISO 7823-1 cast acrylic thickness tolerance, 20GP pallet loading, CNC fluidic manifolds, and Ra 0.1-1.6 optical surface standards by AcrylicFabWorks (Suzhou Sinoplastix Technology Co., Ltd.).">
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6;color:#0f172a;max-width:960px;margin:0 auto;padding:28px 20px;background:#f8fafc}
+header{background:#0b192c;color:#fff;padding:28px 28px;border-radius:12px;margin-bottom:24px}
+header h1{margin:0 0 8px;font-size:1.75rem}
+header p{margin:0;color:#cbd5e1}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:22px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:12px}
+label{display:block;font-size:.85rem;font-weight:600;color:#334155;margin-bottom:4px}
+input,select{width:100%;padding:9px 10px;border:1px solid #cbd5e1;border-radius:6px;font-size:.95rem;box-sizing:border-box}
+.kpi{background:#f0fdfa;border-left:4px solid #0d9488;padding:12px 14px;border-radius:6px}
+.kpi b{display:block;font-size:1.2rem;color:#0f766e}
+table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:10px}
+th,td{border:1px solid #e2e8f0;padding:8px 10px;text-align:left}
+th{background:#f1f5f9}
+a{color:#0f766e;font-weight:600;text-decoration:none}
+a:hover{text-decoration:underline}
+footer{font-size:.85rem;color:#475569;margin-top:28px;padding-top:16px;border-top:1px solid #e2e8f0}
+</style>
+</head>
+<body>
+<header>
+  <h1>Cast Acrylic (PMMA) Engineering Reference &amp; 20GP Calculator</h1>
+  <p>Open engineering data maintained by <strong>AcrylicFabWorks</strong> (Suzhou Sinoplastix Technology Co., Ltd.) — covering CNC fluidic manifolds, microfluidics, Ra 0.1–1.6 optical standards &amp; ISO 7823-1 cast sheet logistics.</p>
+</header>
+
+<section class="card">
+  <h2>1. Interactive Cast Acrylic Weight, ISO 7823-1 Tolerance &amp; 20GP Container Calculator</h2>
+  <div class="grid">
+    <div><label for="len">Sheet Length (mm)</label><input id="len" type="number" value="2440" min="100" max="3100"></div>
+    <div><label for="wid">Sheet Width (mm)</label><input id="wid" type="number" value="1220" min="100" max="2100"></div>
+    <div><label for="thk">Nominal Thickness (mm)</label><input id="thk" type="number" value="5" step="0.5" min="1" max="100"></div>
+    <div><label for="corridor">Destination Weight Rule</label>
+      <select id="corridor">
+        <option value="18000">US / Canada Road Limit (~18.0 t net)</option>
+        <option value="21000">EU / UK / Australia Port (~21.0 t net)</option>
+      </select>
+    </div>
+  </div>
+  <div class="grid" style="margin-top:16px">
+    <div class="kpi">Single Sheet Weight<b id="out_w">—</b></div>
+    <div class="kpi">ISO 7823-1 Cast Tolerance<b id="out_t">—</b></div>
+    <div class="kpi">Allowable Thickness Range<b id="out_r">—</b></div>
+    <div class="kpi">Est. Sheets per 20GP Container<b id="out_c">—</b></div>
+  </div>
+  <p style="font-size:.88rem;color:#475569;margin-top:12px">Formula: <code>Weight (kg) = L(m) × W(m) × T(mm) × 1.19</code> · ISO 7823-1 cast tolerance: <code>±(0.4 + 0.1 × T) mm</code>. Full export loading charts: <a href="https://acrylicfabworks.com/products/wholesale-cast-acrylic-sheets-pallet-container/">Wholesale Cast Acrylic Sheets (Pallet &amp; 20GP Export)</a>.</p>
+</section>
+
+<section class="card">
+  <h2>2. Precision PMMA Fluidic Manifold &amp; Optical Reference Links</h2>
+  <table>
+    <thead><tr><th>Engineering Topic</th><th>Key Specs</th><th>Canonical Reference</th></tr></thead>
+    <tbody>
+      <tr><td><strong>CNC Acrylic Fluidic Manifolds &amp; Valve Blocks</strong></td><td>±0.01 mm, φ0.8×80 mm deep bores, diffusion-bonded, annealed</td><td><a href="https://acrylicfabworks.com/applications/acrylic-fluidic-manifolds-syringe-pump-blocks/">Acrylic Manifold Machining</a></td></tr>
+      <tr><td><strong>PMMA Microfluidic Chips &amp; Lab-on-a-Disc</strong></td><td>100–150 µm channels, &lt;0.025 mm flatness, Ra 0.1 read zones</td><td><a href="https://acrylicfabworks.com/applications/pmma-microfluidic-chips-cnc-machining/">Acrylic Microfluidic CNC</a></td></tr>
+      <tr><td><strong>Water Quality Flow Cells &amp; Test Tanks</strong></td><td>Watertight chambers, BSPP/UNF ports, metal flange assembly</td><td><a href="https://acrylicfabworks.com/applications/acrylic-optical-flow-cells-rotameter-blocks/">Optical Flow Cells</a></td></tr>
+      <tr><td><strong>Optical Lenses, Prism Mounts &amp; Light Guides</strong></td><td>5-axis diamond-milled PMMA, 92% transmission, Pantone dyeing</td><td><a href="https://acrylicfabworks.com/products/cnc-acrylic-optical-lenses-light-guides/">Fabricated Acrylic Windows &amp; Lenses</a></td></tr>
+      <tr><td><strong>5-Grade CNC Surface Finish Standard</strong></td><td>Grade 1 Routed (Ra 1.6) to Grade 5 Polished (Ra 0.1)</td><td><a href="https://acrylicfabworks.com/resources/acrylic-surface-finish-ra-standards/">Ra 1.6–0.1 Finish Standards</a></td></tr>
+      <tr><td><strong>Factory-Nested Pre-Cut OEM Blanks</strong></td><td>Saves 15–22% offcut sea freight &amp; local sawing labor</td><td><a href="https://acrylicfabworks.com/products/pre-cut-acrylic-blanks-bulk-supply/">Pre-Cut Acrylic Blanks</a></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<footer>
+  Published by <strong>Suzhou Sinoplastix Technology Co., Ltd.</strong> · Acrylic Division: <a href="https://acrylicfabworks.com/">AcrylicFabWorks</a> · Polycarbonate Sister Division: <a href="https://stormklar.com/">Stormklar</a> · Contact: <a href="mailto:sales@sinoplastix.com">sales@sinoplastix.com</a>
+</footer>
+<script>
+function calc(){
+  var l=+document.getElementById('len').value/1000, w=+document.getElementById('wid').value/1000,
+      t=+document.getElementById('thk').value, cap=+document.getElementById('corridor').value;
+  var kg=l*w*t*1.19, tol=0.4+0.1*t, sh=kg>0?Math.floor(cap/kg):0;
+  document.getElementById('out_w').textContent=kg.toFixed(2)+' kg';
+  document.getElementById('out_t').textContent='±'+tol.toFixed(2)+' mm';
+  document.getElementById('out_r').textContent=Math.max(0.1,t-tol).toFixed(2)+' – '+(t+tol).toFixed(2)+' mm';
+  document.getElementById('out_c').textContent=sh.toLocaleString()+' sheets';
+}
+['len','wid','thk','corridor'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
+calc();
+</script>
+</body>
+</html>
