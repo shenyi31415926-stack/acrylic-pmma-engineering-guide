@@ -30,3 +30,9 @@ This open engineering repository provides structured, vendor-neutral design tabl
 - **Quality System**: ISO 9001 certified (dimensional inspection & Hexagon CMM reports available per order; end-device ISO 13485 / FDA / EU MDR validation remains with the OEM)
 - **Official YouTube Channel**: [https://www.youtube.com/@SinoPlastix](https://www.youtube.com/@SinoPlastix)
 - **Engineering RFQ**: [https://acrylicfabworks.com/request-a-quote/](https://acrylicfabworks.com/request-a-quote/) · `sales@sinoplastix.com`
+
+## Official 5-Axis CNC Machining Showcase Videos (YouTube — @SinoPlastix)
+
+- **Custom CNC Acrylic Fluidic Manifolds & Deep Micro-Bores (±0.01 mm, Cast PMMA)**: https://www.youtube.com/shorts/Jnqe4HI0F4k → [Engineering Specs & Quote](https://acrylicfabworks.com/applications/acrylic-fluidic-manifolds-syringe-pump-blocks/)
+- **Deep Micro-Bores & Chip-Free Fine Threads in Cast PMMA (±0.01 mm CNC Acrylic)**: https://www.youtube.com/shorts/VfYZuuTjInM → [PMMA Microfluidic CNC](https://acrylicfabworks.com/applications/pmma-microfluidic-chips-cnc-machining/)
+- **5-Axis Optical CNC Acrylic Flow Cells & PMMA Housings (92% Clarity, Ra 0.1)**: https://www.youtube.com/shorts/xkdZ1aELh_o → [Optical Flow Cells](https://acrylicfabworks.com/applications/acrylic-optical-flow-cells-rotameter-blocks/)
