@@ -1,0 +1,8 @@
+port_standard,thread_type,recommended_for_pmma,sealing_method,min_wall_around_port_mm,crazing_risk_if_unannealed,engineering_notes
+1/4-28 UNF Flat-Bottom,Straight,Preferred,Flangeless ferrule / PEEK nut + O-ring,4.0,Low,Standard IVD & HPLC microfluidic manifold port; zero radial wedge stress
+M6x1.0 Flat-Bottom,Straight,Preferred,Flat-bottom ferrule / Viton or EPDM O-ring,4.5,Low,Common European IVD & analytical instrument fitting
+G1/8 (BSPP) Parallel,Straight,Preferred,Captive O-ring boss face seal,6.0,Low,Ideal for water-quality flow cells and pressure sensors
+G1/4 (BSPP) Parallel,Straight,Preferred,Captive O-ring boss face seal,7.5,Low,High-flow analytical & rotameter manifold connections
+ISO 80369 Luer Taper,6% Taper,Conditional,Press/Lock Luer fitting,3.5,Moderate,Requires ±0.01 mm precision reaming & stress-relief annealing
+M4/M5 Metal Insert (Helicoil/Brass),Straight + Insert,Preferred for Field Service,Metal-to-metal torque isolation,5.0,Very Low,Mandatory where flanges or sensors undergo repeated disassembly
+1/8 NPT / 1/4 NPT Tapered,Tapered Pipe,Avoid if Possible,PTFE tape (avoid liquid threadlockers),8.0,High,Taper wedge creates continuous hoop stress; substitute BSPP/UNF or metal insert whenever feasible
