@@ -1,0 +1,5 @@
+tank_height_mm,longest_unsupported_span_mm,recommended_cast_pmma_wall_mm,joint_construction,flange_sealing_method,leak_test_protocol
+300,500,12,CNC rabbet + 2-part PMMA weld,EPDM flat gasket + 316L backing ring,24h full hydrostatic fill + dye check
+500,800,18-20,CNC rabbet + 2-part PMMA weld + euro-brace,Machined O-ring gland (Ra <= 0.8 um),24h full fill + 0.2 bar proof hold
+800,1200,25-30,Monolithic rebated walls + steel frame,Bolted 316L bulkhead + Viton O-ring,24h hydrostatic + ultrasonic seam check
+1000,1500,35-40,Heavy 2-part polymerized seams + perimeter brace,Custom CNC stainless motor/sensor flange,24h full fill + customer witness video

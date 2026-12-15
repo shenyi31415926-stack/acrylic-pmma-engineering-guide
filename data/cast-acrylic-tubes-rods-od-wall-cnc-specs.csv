@@ -1,0 +1,5 @@
+product_form,od_diameter_range_mm,wall_thickness_mm,standard_length_mm,cnc_operations_supported,typical_tolerance_mm
+Centrifugally Cast Acrylic Tube (Small-Med),50-150,3-15,1000-2000,OD/ID turning, BSPP/UNF threads, O-ring grooves, flange bonding,±0.05-±0.10 (CNC machined)
+Centrifugally Cast Acrylic Tube (Large),160-400,5-25,1000-2000,CNC grooving, radial sight ports, internal optical polish,±0.08-±0.15 (CNC machined)
+Centrifugally Cast Acrylic Cylinder (Jumbo),420-600,10-35,1000-2000,End-face truing, stainless flange assembly, pressure testing,±0.10-±0.20 (CNC machined)
+Solid Cast Acrylic Rod (Precision Turned),20-200,Solid,1000-2000,5-axis turning, deep axial drilling, Ra 0.1 optical polishing,±0.02-±0.05 (CNC machined)

@@ -1,0 +1,9 @@
+geometry_type,characteristic_span_or_od_mm,operating_pressure_bar,recommended_wall_mm,design_safety_factor,seal_groove_roughness_um,recommended_o_ring_elastomer,annealing_required
+Rectangular Flat Lid/Wall (-1 bar Vacuum),250x250,Full Vacuum (-1.0 bar),20,4.5,Ra <= 0.8,EPDM or Viton (70 Shore A),Yes (80C stepped)
+Rectangular Flat Lid/Wall (-1 bar Vacuum),400x400,Full Vacuum (-1.0 bar),30,4.3,Ra <= 0.8,EPDM or Viton (70 Shore A),Yes (80C stepped)
+Rectangular Flat Lid/Wall (-1 bar Vacuum),600x600,Full Vacuum (-1.0 bar),45,4.2,Ra <= 0.8,Viton / Silicone (60-70 Shore A),Yes (80C stepped)
+Cylindrical Vacuum Chamber (-1 bar),OD 200,Full Vacuum (-1.0 bar),10,5.0,Ra <= 0.8,EPDM or Viton,Yes (80C stepped)
+Cylindrical Vacuum Chamber (-1 bar),OD 350,Full Vacuum (-1.0 bar),15,4.6,Ra <= 0.8,EPDM or Viton,Yes (80C stepped)
+Cylindrical Hydrostatic Vessel (+2 bar),OD 200,Internal +2.0 bar,12,4.5,Ra <= 0.8,Viton / EPDM,Yes (80C stepped)
+Cylindrical Hydrostatic Vessel (+4 bar),OD 200,Internal +4.0 bar,20,4.2,Ra <= 0.8,Viton (75 Shore A),Yes (80C stepped)
+Cylindrical Hydrostatic Vessel (+6 bar),OD 250,Internal +6.0 bar,30,4.1,Ra <= 0.8,Viton (75 Shore A),Yes (80C stepped)

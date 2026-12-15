@@ -1,0 +1,6 @@
+block_thickness_mm,general_cnc_tolerance_mm,critical_5axis_tolerance_mm,max_pocket_depth_to_tool_dia,annealing_temp_c,annealing_soak_hours,cooldown_rate_c_per_hr,polish_allowance_mm,typical_polish_grade
+30-45,±0.10,±0.02,4:1,80,3.5-5.0,<=12,0.015,Ra 0.2-0.1 Diamond/Buff
+50-80,±0.10,±0.025,4.5:1,78-80,6.0-9.0,<=10,0.020,Ra 0.2-0.1 Diamond/Vapor
+85-120,±0.15,±0.03,5:1,76-78,10.0-14.0,<=8,0.025,Ra 0.2-0.1 Optical Buff
+125-160,±0.20,±0.04,5:1,75-78,15.0-19.0,<=6,0.030,Ra 0.2-0.1 Optical Buff
+165-200,±0.25,±0.05,5:1,75-77,20.0-24.0,<=5,0.030,Ra 0.2-0.1 Optical Buff

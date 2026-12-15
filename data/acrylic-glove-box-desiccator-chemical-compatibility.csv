@@ -1,0 +1,9 @@
+reagent_or_parameter,cast_pmma_compatibility,polycarbonate_compatibility,engineering_guideline_and_limit
+Glove Port Standard ID (mm),150 / 180 / 200 mm,150 / 180 / 200 mm,Center-to-center spacing 400-440 mm; O-ring retained Delrin/aluminum rings
+Nitrogen Purge Humidity Recovery,<5% RH in 8-15 min,<5% RH in 8-15 min,Requires dual-stage EPDM door gasket + 0.5-1.5 mbar relief valve
+Deionized Water & Aqueous Buffers,Excellent,Excellent,Zero haze or swelling in continuous wet-lab operation
+Dilute Acids (10% HCl / H2SO4),Good to Excellent,Good,Annealed cast PMMA resists crazing; rinse spills promptly
+Isopropyl Alcohol (IPA <=70%),Conditional (Annealed Only),Fair,Never wipe un-annealed machined edges with IPA; use mild soap or anti-static cleaner
+Ethanol (>50% Concentration),Not Recommended,Fair,Causes rapid stress crazing on machined PMMA; switch to PC or glass liner
+Acetone / Chloroform / MEK,Incompatible (Dissolves),Incompatible (Attacks),Strict solvent taboo for PMMA enclosures; specify PTFE or glass barriers
+Aliphatic Hydrocarbons / Oils,Good,Good,Suitable for mechanical and analytical instrument housings

@@ -1,0 +1,5 @@
+fabrication_method,diameter_range_mm,wall_thickness_uniformity_pct,angular_deviation_arcmin,typical_surface_finish_ra_um,visible_transmittance_400_700nm_pct,nir_lidar_transmittance_850_940nm_pct,subsea_depth_suitability_m
+5-Axis CNC Turned & Diamond Milled Cast PMMA,50-350,±1.5% concentric,<=1.5 arcmin,Ra 0.1,92.0,90.5-91.5,100-600 m (design-dependent)
+CNC Turned Thick Subsea Pressure Dome,100-300,±1.2% concentric,<=1.2 arcmin,Ra 0.1,91.8,90.0-91.2,300-1000 m (per PE calc)
+Optical Free-Blown Thermoformed Hemisphere,150-600,±15-25% crown thinning,4.0-8.0 arcmin,Ra 0.15-0.25,92.0,90.5,Surface / shallow <=50 m
+Vacuum-Drape Formed Sensor Cover,100-800,±12-20% thickness drop,5.0-10.0 arcmin,Ra 0.25-0.4,91.5,89.5-90.5,Non-pressurized UAV/UGV/LiDAR

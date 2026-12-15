@@ -1,0 +1,6 @@
+specialty_pmma_grade,thickness_range_mm,key_performance_metric,standard_reference,light_transmission_pct,typical_b2b_application
+4H-6H Hard-Coated Abrasion-Resistant Cast PMMA,2-20,Pencil hardness 4H-6H; Taber haze <3%,ASTM D1044 / D3363,>=91%,Instrument overlays / touch bezels / cleanroom doors
+Satin Anti-Glare (AG) Cast PMMA,2-12,Controlled 20-60 GU low-reflection surface,ISO 2813,86-90%,HMI control panels / museum glazing / kiosks
+Anti-Reflective (AR) Optical PMMA,2-10,Single/double-side AR coating; >=96% T,Optical spec,>=96%,Medical displays / precision optical gauges
+Highway & Rail Acoustic Noise Barrier PMMA,15-25,Airborne sound insulation DLR 30-34 dB,EN 1793-2 / EN 1794,>=91%,Highway bridges / rail viaducts / urban sound walls
+Impact-Modified Cast PMMA,3-15,5-8x higher Izod impact vs standard PMMA,ISO 180,90-91%,Vandal-resistant transit glazing & heavy guards

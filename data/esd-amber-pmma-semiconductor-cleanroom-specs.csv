@@ -1,0 +1,5 @@
+grade_variant,surface_resistivity_ohm_sq,static_decay_time_sec,light_transmission_pct,uv_cutoff_wavelength_nm,pencil_hardness,thickness_range_mm,primary_semiconductor_application
+Clear Permanent ESD Hard-Coated Cast PMMA,10^6 - 10^8,<0.05,>=90,Standard (~380 nm),4H-6H,3 - 20,Wet bench hoods / wafer mini-environments / SMT covers
+Amber Yellow-Room ESD Anti-Static Cast PMMA,10^6 - 10^8,<0.05,55-65 (visible >520 nm),<500 nm (>99.8% UV/blue block),4H-6H,3 - 15,Photolithography yellow-room windows & inspection doors
+Standard Amber UV-Blocking Cast PMMA (Non-ESD),>10^14,N/A,60-68 (visible >520 nm),<500 nm (>99.8% UV/blue block),2H-3H,3 - 25,Cleanroom glazing partitions & UV-sensitive resin booths
+Clear Abrasion-Resistant Hard-Coated PMMA,>10^14,N/A,>=92,Standard (~380 nm),4H-6H,2 - 20,Chemical-wipe HMI shields & robotics inspection windows
